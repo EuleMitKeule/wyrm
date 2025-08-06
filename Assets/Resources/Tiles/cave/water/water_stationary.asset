@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 174a85ed4adf30c4ba5fde91041dc95c, type: 3}
+  m_Name: water_stationary
+  m_EditorClassIdentifier: 
+  m_Sprite: {fileID: -4100666375366578394, guid: 7e654480535f69c498115e8b8410926e,
+    type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5882353}
+  m_Transform:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_InstancedGameObject: {fileID: 0}
+  m_Flags: 1
+  m_ColliderType: 1
+  _surfaceTile: {fileID: 11400000, guid: 49bd202b13080d547927837b7ae01f13, type: 2}
+  _bodyTile: {fileID: 11400000, guid: 68e969e659ccead4e9fd285a8b3e589a, type: 2}
+  _splashTile: {fileID: 11400000, guid: 8a7c4035f2d6e1e459cfb34b7107393e, type: 2}
+  _splashMidTile: {fileID: 11400000, guid: 17fc7006ace51a046a0255b932564be7, type: 2}
+  _splashRightTile: {fileID: 11400000, guid: 43956b1a8eaed1f40abc95c8545a3725, type: 2}
+  _splashLeftTile: {fileID: 11400000, guid: 7a7a6b05eafc0064ab25381214a111e1, type: 2}
